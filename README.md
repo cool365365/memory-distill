@@ -32,9 +32,25 @@
 - **精确优于冗长**：一句话只说清一件事；
 - 绝对时间（`YYYY-MM-DD`），不用「今天」「最近」。
 
+## 安装
+
+把这句话发给你的 Agent（如 workbuddy / codex / claude code / zcode 等等）即可：
+
+```text
+请安装这个 skill：https://github.com/cool365365/memory-distill
+```
+
+## 建议配套安装
+
+[session-handover](https://github.com/cool365365/session-handover)，与本包构成完整收束工作流：
+
+```text
+请安装这个 skill：https://github.com/cool365365/session-handover
+```
+
 ## 使用
 
-把本目录放入 `~/.workbuddy/skills/memory-distill/`，对话中说「整理下长期记忆」「这阶段做完了，沉淀一下」等即可触发；也可由 session-handover 在收束流程中自动调用。
+对话中说「整理下长期记忆」「这阶段做完了，沉淀一下」等即可触发；也可由 session-handover 在收束流程中自动调用。
 
 ## 目录结构
 
